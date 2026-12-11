@@ -37,6 +37,21 @@
       "releaseTag": "copado-apps-script-webapp-v0.2.0"
     },
     {
+      "name": "copado-back-deploy-analysis",
+      "version": "0.1.0",
+      "path": "skills/copado-back-deploy-analysis",
+      "owners": [
+        "abhisheksaxena7",
+        "joecopado"
+      ],
+      "compatibility": {
+        "cursor": true,
+        "claudeCode": true,
+        "agentSkills": "portable"
+      },
+      "releaseTag": "copado-back-deploy-analysis-v0.1.0"
+    },
+    {
       "name": "copado-cicd-crt-handoff",
       "version": "0.1.0",
       "path": "skills/copado-cicd-crt-handoff",
@@ -67,6 +82,21 @@
       "releaseTag": "copado-cicd-object-model-v0.1.0"
     },
     {
+      "name": "copado-commit-and-validate",
+      "version": "0.1.0",
+      "path": "skills/copado-commit-and-validate",
+      "owners": [
+        "abhisheksaxena7",
+        "joecopado"
+      ],
+      "compatibility": {
+        "cursor": true,
+        "claudeCode": true,
+        "agentSkills": "portable"
+      },
+      "releaseTag": "copado-commit-and-validate-v0.1.0"
+    },
+    {
       "name": "copado-crt-jwt-provisioning",
       "version": "0.1.0",
       "path": "skills/copado-crt-jwt-provisioning",
@@ -95,6 +125,36 @@
         "agentSkills": "portable"
       },
       "releaseTag": "copado-crt-pace-batch-trigger-v0.1.0"
+    },
+    {
+      "name": "copado-release-notes-standards",
+      "version": "0.1.0",
+      "path": "skills/copado-release-notes-standards",
+      "owners": [
+        "abhisheksaxena7",
+        "joecopado"
+      ],
+      "compatibility": {
+        "cursor": true,
+        "claudeCode": true,
+        "agentSkills": "portable"
+      },
+      "releaseTag": "copado-release-notes-standards-v0.1.0"
+    },
+    {
+      "name": "copado-user-story-standards",
+      "version": "0.1.0",
+      "path": "skills/copado-user-story-standards",
+      "owners": [
+        "abhisheksaxena7",
+        "joecopado"
+      ],
+      "compatibility": {
+        "cursor": true,
+        "claudeCode": true,
+        "agentSkills": "portable"
+      },
+      "releaseTag": "copado-user-story-standards-v0.1.0"
     },
     {
       "name": "salesforce-apex-test-patterns",

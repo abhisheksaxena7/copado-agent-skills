@@ -94,5 +94,37 @@
     "claudeCode": [
       "Read the full transcript of a Copado AI dialogue from Apex"
     ]
+  },
+  "copado-back-deploy-analysis": {
+    "cursor": [
+      "Back deploy main into the dev sandbox and show the branch delta first"
+    ],
+    "claudeCode": [
+      "The lower environment drifted from production; analyze the back promotion before creating it"
+    ]
+  },
+  "copado-commit-and-validate": {
+    "cursor": [
+      "Commit the Fabrikam discount field to the user story and validate it"
+    ],
+    "claudeCode": [
+      "Commit these metadata changes and run validation only, with no deployment"
+    ]
+  },
+  "copado-release-notes-standards": {
+    "cursor": [
+      "Write release notes for the Fabrikam quoting update"
+    ],
+    "claudeCode": [
+      "Rewrite the release notes so each persona knows what to do"
+    ]
+  },
+  "copado-user-story-standards": {
+    "cursor": [
+      "Draft a user story for letting reps clone a Fabrikam quote"
+    ],
+    "claudeCode": [
+      "Rewrite these three user stories using our standards"
+    ]
   }
 }

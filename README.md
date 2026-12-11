@@ -22,11 +22,15 @@ Salesforce platform knowledge:
 
 Copado product knowledge:
 
-- `copado-cicd-object-model` `0.1.0`: what Copado CI/CD stores, and the read-only discovery method for extending the map.
+- `copado-ai-dialogue-api` `0.1.0`: the confirmed Copado AI dialogue API surface for Apex and Robot Framework integrations.
+- `copado-back-deploy-analysis` `0.1.0`: compare the real lower and upper branches before a back promotion, then report story groups, conflicts, and lower-environment cleanup.
 - `copado-cicd-crt-handoff` `0.1.0`: diagnose a robotic test run's missing or wrong variables from the CI/CD records instead of by burning builds.
+- `copado-cicd-object-model` `0.1.0`: what Copado CI/CD stores, and the read-only discovery method for extending the map.
+- `copado-commit-and-validate` `0.1.0`: after a user-story commit, wait for the commit job and automated quality gates, then run a validation-only promotion.
 - `copado-crt-jwt-provisioning` `0.1.0`: end-to-end JWT provisioning for a Copado Robotic Testing job, including the External Client App path.
 - `copado-crt-pace-batch-trigger` `0.1.0`: fire many robotic test builds in one call, with per-run parameters and safe response handling.
-- `copado-ai-dialogue-api` `0.1.0`: the confirmed Copado AI dialogue API surface for Apex and Robot Framework integrations.
+- `copado-release-notes-standards` `0.1.0`: the release-note template that answers what changed, when, why it matters, what each persona must do, and where to get help.
+- `copado-user-story-standards` `0.1.0`: the required sections and formatting rules for Copado user stories.
 
 ## Quick install
 
